@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Catalog - Perpustakaan</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <div class="dashboard-page">
+    <div class="login-card">
+      <div class="header">
+        <h1>Catalog Buku</h1>
+        <button onclick="window.location.href='dashboard.html'">Kembali</button>
+      </div>
+
+      <div class="nav">
+        <a href="dashboard.html">Beranda</a>
+        <a href="history.html">Riwayat Peminjaman</a>
+        <a href="about.html">Tentang</a>
+      </div>
+
+      <div class="search-row">
+        <input id="searchInput" type="search" placeholder="Cari judul atau penulis...">
+        <button type="button" id="clearSearch">Clear</button>
+      </div>
+
+      <main>
+        <section class="section active">
+          <div class="catalog-grid" id="catalogGrid"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div id="borrowModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <h3 id="modalTitle">Konfirmasi Peminjaman</h3>
+      <p id="modalBody">Apakah Anda yakin ingin meminjam buku ini?</p>
+      <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:12px;">
+        <button id="modalCancel">Batal</button>
+        <button id="modalConfirm">Konfirmasi</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

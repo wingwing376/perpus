@@ -1,0 +1,196 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: linear-gradient(180deg, #000000 0%, #001f3f 100%);
+  color: #e6f0ff;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.login-card {
+  width: min(440px, 100%);
+  background: linear-gradient(180deg, #071222 0%, #001a30 100%);
+  border-radius: 24px;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.6);
+  padding: 36px 32px;
+}
+
+.login-page .login-card h1 {
+  margin: 0 0 12px;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.login-page .login-card p {
+  margin: 0 0 24px;
+  line-height: 1.6;
+  color: #cfe8ff;
+  text-align: center;
+}
+
+.login-card label { display:block; margin-bottom:8px; font-weight:600; }
+
+.login-card input {
+  width:100%;
+  border:1px solid #203244;
+  background: rgba(255,255,255,0.02);
+  color:#e6f0ff;
+  border-radius:16px;
+  padding:14px 16px;
+  font-size:1rem;
+  margin-bottom:20px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.login-card input:focus {
+  outline:none;
+  border-color:#4f8bff;
+  box-shadow:0 0 0 6px rgba(79,139,255,0.08);
+}
+
+.login-card button {
+  width:100%; border:none; border-radius:16px;
+  background: linear-gradient(90deg, #1e40af 0%, #0b254d 100%);
+  color:#ffffff; font-size:1rem; padding:14px 16px; cursor:pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.login-card button:hover{ background: linear-gradient(90deg,#15358f 0%,#081a3b 100%); transform: translateY(-1px); }
+
+.signup-prompt {
+  margin-top: 18px;
+  text-align: center;
+  color: #9fbfe6;
+  font-size: 0.95rem;
+}
+
+.signup-prompt a {
+  color: #4f8bff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.signup-prompt a:hover {
+  color: #60a5fa;
+  text-decoration: underline;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: 24px;
+}
+
+.modal-content-signup {
+  width: min(440px, 100%);
+  background: linear-gradient(180deg, #071222 0%, #001a30 100%);
+  border-radius: 24px;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.8);
+  padding: 36px 32px;
+}
+
+.modal-content-signup h2 {
+  margin: 0 0 12px;
+  font-size: 1.75rem;
+  text-align: center;
+  color: #e6f0ff;
+}
+
+.modal-content-signup form {
+  display: grid;
+  gap: 16px;
+}
+
+.modal-content-signup label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #e6f0ff;
+}
+
+.modal-content-signup input {
+  width: 100%;
+  border: 1px solid #203244;
+  background: rgba(255, 255, 255, 0.02);
+  color: #e6f0ff;
+  border-radius: 16px;
+  padding: 14px 16px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.modal-content-signup input:focus {
+  outline: none;
+  border-color: #4f8bff;
+  box-shadow: 0 0 0 6px rgba(79, 139, 255, 0.08);
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.modal-buttons button {
+  flex: 1;
+  border: none;
+  border-radius: 16px;
+  color: #ffffff;
+  font-size: 1rem;
+  padding: 14px 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.modal-buttons button[type="submit"] {
+  background: linear-gradient(90deg, #1e40af 0%, #0b254d 100%);
+}
+
+.modal-buttons button[type="submit"]:hover {
+  background: linear-gradient(90deg, #15358f 0%, #081a3b 100%);
+  transform: translateY(-1px);
+}
+
+.modal-buttons button[type="button"] {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #9fbfe6;
+}
+
+.modal-buttons button[type="button"]:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+#signupMessage {
+  margin-top: 16px;
+  min-height: 24px;
+  font-weight: 600;
+}
+
+#signupMessage.success {
+  color: #60a5fa;
+}
+
+#signupMessage.error {
+  color: #ff7b7b;
+}
+
+.message{ margin-top:16px; min-height:24px; font-weight:600; }
+.message.success{ color:#60a5fa; }
+.message.error{ color:#ff7b7b; }

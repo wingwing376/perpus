@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Beranda - Perpustakaan</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <div class="dashboard-page">
+    <div class="login-card">
+      <div class="header">
+        <h1>Perpustakaan</h1>
+        <button id="logoutBtn">Logout</button>
+      </div>
+
+      <div class="dashboard-top">
+        <div class="welcome-card">
+          <h2>Selamat datang!</h2>
+          <p>Telusuri katalog buku, pinjam dengan mudah, dan cek riwayat peminjaman Anda.</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span>Total Buku</span>
+            <strong id="totalBooks">0</strong>
+          </div>
+          <div class="stat-card">
+            <span>Sedang Dipinjam</span>
+            <strong id="borrowedCount">0</strong>
+          </div>
+          <div class="stat-card">
+            <span>Tersedia</span>
+            <strong id="availableCount">0</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav">
+        <a href="catalog.html" class="nav-link">Catalog</a>
+        <a href="history.html" class="nav-link">Riwayat Peminjaman</a>
+        <a href="about.html" class="nav-link">Tentang</a>
+      </div>
+
+      <div class="search-row">
+        <input id="searchInput" type="search" placeholder="Cari judul atau penulis...">
+        <button type="button" id="clearSearch">Clear</button>
+      </div>
+
+      <main>
+        <section id="catalog" class="section active">
+          <div class="catalog-grid" id="catalogGrid"></div>
+        </section>
+
+        <section id="history" class="section">
+          <div class="history-header">
+            <h3>Riwayat Peminjaman</h3>
+            <button id="clearHistoryBtn">Hapus Riwayat</button>
+          </div>
+          <ul id="historyList"></ul>
+        </section>
+
+        <section id="about" class="section">
+          <p>Ini adalah demo halaman beranda. Aplikasi menampilkan katalog buku, riwayat peminjaman, dan informasi tentang layanan.</p>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Borrow confirmation modal -->
+  <div id="borrowModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <h3 id="modalTitle">Konfirmasi Peminjaman</h3>
+      <p id="modalBody">Apakah Anda yakin ingin meminjam buku ini?</p>
+      <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:12px;">
+        <button id="modalCancel">Batal</button>
+        <button id="modalConfirm">Konfirmasi</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

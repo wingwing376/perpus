@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Riwayat Peminjaman - Perpustakaan</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <div class="dashboard-page">
+    <div class="login-card">
+      <div class="header">
+        <h1>Riwayat Peminjaman</h1>
+        <button onclick="window.location.href='dashboard.html'">Kembali</button>
+      </div>
+
+      <div class="nav">
+        <a href="dashboard.html">Beranda</a>
+        <a href="catalog.html">Catalog</a>
+        <a href="about.html">Tentang</a>
+      </div>
+
+      <main>
+        <section class="section active">
+          <div class="history-header">
+            <p>Daftar semua buku yang pernah Anda pinjam.</p>
+            <button id="clearHistoryBtn">Hapus Riwayat</button>
+          </div>
+          <ul id="historyList"></ul>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
